@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "SINBOUND: Rise Or Rot",
+    "slug": "sinbound-rise-or-rot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sinbound",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#080808",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sinbound.riseorrot"
+    },
+    "android": {
+      "package": "com.sinbound.riseorrot",
+      "adaptiveIcon": {
+        "backgroundColor": "#080808",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#080808",
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 280
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
